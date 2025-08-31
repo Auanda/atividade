@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    background-color: white;
+    color: purple;
+    margin: 0;
+    padding: 0;
+}
+
+.caixa {
+    background-color: #fafafa;
+    border: 2px solid purple;
+    padding: 1em; 
+    margin: 2em auto;
+    width: 80%; 
+    border-radius: 10px;
+}
+
+
+section {
+    min-height: 30vh;
+    padding: 1em;
+}
+
+
+.destaque {
+    background-color: black;
+    color: violet;
+    padding: 0.2em;
+    border-radius: 4px;
+}
+
+
+
+
+
